@@ -1,3 +1,3 @@
 test
 
-[asciidoc](asiidoc)
+[asciidoc](asciidoc)
